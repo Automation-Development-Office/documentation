@@ -1,6 +1,6 @@
 {
   "organization": "Automation-Development-Office",
-  "generated_at": "2026-12-09T19:32:56Z",
+  "generated_at": "2026-12-10T21:31:56Z",
   "products": [
     {
       "id": "ado",
@@ -65,7 +65,7 @@
       "deployed": {
         "prod": {
           "version": "2.1.1",
-          "updated_at": "2026-12-09T19:32:59Z",
+          "updated_at": "2026-12-10T21:32:00Z",
           "notes": "Resolved `ghcr.io/automation-development-office/ado-ee:latest` to `2.1.1` by digest.",
           "source": "ghcr:latest",
           "digest": "sha256:b5ee3533dc2ce9a920353aa36c5ed2a5a94ed42ceb33f3cbdfe8db28c17d621c",
@@ -108,7 +108,7 @@
           "updated_at": null,
           "notes": "Found `ghcr.io/automation-development-office/ado-preflight-ui:latest` but no matching version tag for digest.",
           "source": "ghcr:latest",
-          "digest": "sha256:684cd952bb226a3e5632d6a4418308aed62788c0fefde6fe6af7859aad580c09",
+          "digest": "sha256:401feeab6f2899463b81a798223258615d1653b7cb484b1c18e122d672812954",
           "manual": null
         },
         "stage": {
