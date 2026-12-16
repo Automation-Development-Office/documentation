@@ -1,6 +1,6 @@
 # ADO release and deployment status
 
-_Generated automatically for [`Automation-Development-Office`](https://github.com/Automation-Development-Office). Last refresh: `2026-12-16T01:41:04Z`._
+_Generated automatically for [`Automation-Development-Office`](https://github.com/Automation-Development-Office). Last refresh: `2026-12-16T16:25:22Z`._
 
 This page tracks **released** versions (GitHub Releases) and **deployed / published channel** versions from [`deployments.yml`](deployments.yml), which the nightly workflow auto-fills from GHCR and configured sources.
 
